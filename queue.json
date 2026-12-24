@@ -993,7 +993,10 @@
     "image_prompt": "Two professionals in dark tailored suits shaking hands firmly across a minimalist dark wooden table, cinematic shadows, high contrast, photo realistic.",
     "ai_bg": true,
     "image": "posts/20261224-132944/3-prodaja.jpg",
-    "status": "pending",
-    "created": "2026-12-24T13:30:53.703185+01:00"
+    "status": "published",
+    "created": "2026-12-24T13:30:53.703185+01:00",
+    "ig_media_id": "17880803421585226",
+    "published_slot": "2026-12-24 18:00",
+    "published_at": "2026-12-24T19:59:49.238423+01:00"
   }
 ]
