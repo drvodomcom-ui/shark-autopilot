@@ -956,5 +956,44 @@
     "ig_media_id": "18115754495235140",
     "published_slot": "2026-12-19 18:00",
     "published_at": "2026-12-19T20:22:06.022677+01:00"
+  },
+  {
+    "id": "20261224-132944-1",
+    "key": "motivacija",
+    "slot": "08:00",
+    "title": "Pobednici biraju teret discipline umesto tereta kajanja",
+    "caption": "Svakog jutra biraš jednu od dve vrste bola: bol rada ili bol propuštene šanse.\n\nKajanje je uvek teže jer traje godinama. Ako danas ne uradiš ono što znaš da moraš, odlažeš svoj napredak i plaćaš cenu kroz osećaj nezadovoljstva. Nema tajne formule. Tvoj fokus određuje tvoj dan.\n\nKako da primeniš ovo danas: Izaberi najteži zadatak koji odlažeš cele nedelje. Reši ga u prvih sat vremena rada pre nego što proveriš poruke i društvene mreže.\n\nSačuvaj ovu objavu kao podsetnik pre nego što kreneš na posao.\n\n#motivacija #uspeh #mindset #disciplina #fokus #ciljevi #snaga #produktivnost #pobeda",
+    "topic": "Izbor između bola discipline i bola kajanja",
+    "image_prompt": "A focused man walking purposefully through a dark modern city street at dawn, dramatic cinematic rim light, deep shadows, ultra realistic.",
+    "ai_bg": true,
+    "image": "posts/20261224-132944/1-motivacija.jpg",
+    "status": "pending",
+    "created": "2026-12-24T13:29:49.125352+01:00"
+  },
+  {
+    "id": "20261224-132944-2",
+    "key": "novac",
+    "slot": "13:00",
+    "title": "Pregovaraj o fiksnim računima i zadrži svoj novac",
+    "caption": "Najveće curenje novca nije kafa, već pasivno plaćanje starih ugovora.\n\nVećina ljudi godinama plaća istu cenu za telefon, internet ili osiguranje, dok novi korisnici dobijaju ogromne popuste. Banke i provajderi računaju na tvoju lenjost. Jedan poziv može da ti oslobodi ozbiljan novac svake godine.\n\nKonkretan primer: Ako pozoveš svog operatera i tražiš popust koji nude novim pretplatnicima ili zapretiš prelaskom kod konkurencije, često možeš smanjiti račun sa 3.500 dinara na 2.300 dinara. To je ušteda od 14.400 dinara godišnje za samo dvadeset minuta razgovora. Taj novac odmah preusmeri na otplatu duga ili investicije.\n\nKomentariši kada si poslednji put proverio svoje mesečne tarife.\n\n#novac #finansije #stednja #budzet #licnefinansije #investiranje #pametno #bogatstvo #zarada",
+    "topic": "Pregovaranje fiksnih troškova i mesečnih računa",
+    "image_prompt": "Close-up of a sleek glass desk with financial contracts and a smartphone, moody dramatic lighting, dark corporate office background, photorealistic.",
+    "ai_bg": false,
+    "image": "posts/20261224-132944/2-novac.jpg",
+    "status": "pending",
+    "created": "2026-12-24T13:30:49.733514+01:00"
+  },
+  {
+    "id": "20261224-132944-3",
+    "key": "prodaja",
+    "slot": "18:00",
+    "title": "Tehnika uslovnog pristanka štiti tvoju poziciju",
+    "caption": "Nikada ne spuštaj cenu a da zauzvrat ne tražiš nešto vredno.\n\nKada kupac ili klijent zatraži popust, većina prodavaca odmah popusti jer se plaši odbijanja. Time samo šalješ poruku da je tvoja početna ponuda bila naduvana i gubiš kontrolu nad razgovorom. Umesto običnog pristanka, primeni tehniku uslovnog ustupka.\n\nKako da je primeniš danas: Ako klijent kaže da mu je cena previsoka, odgovori: „Mogu da vam odobrim tu cenu, pod uslovom da potpišemo ugovor na dvanaest meseci umesto šest“ ili „Moguće je, ako uplatu izvršite u celosti danas“. Time zadržavaš poštovanje i kontrolišeš dogovor.\n\nPodeli ovo sa kolegom koji radi u prodaji.\n\n#prodaja #pregovaranje #biznis #posao #zarada #psihologija #trgovina #vestine #klijenti",
+    "topic": "Tehnika uslovnog ustupka u prodajnim pregovorima",
+    "image_prompt": "Two professionals in dark tailored suits shaking hands firmly across a minimalist dark wooden table, cinematic shadows, high contrast, photo realistic.",
+    "ai_bg": true,
+    "image": "posts/20261224-132944/3-prodaja.jpg",
+    "status": "pending",
+    "created": "2026-12-24T13:30:53.703185+01:00"
   }
 ]
