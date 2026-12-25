@@ -1004,5 +1004,44 @@
     "ig_media_id": "17880803421585226",
     "published_slot": "2026-12-24 18:00",
     "published_at": "2026-12-24T19:59:49.238423+01:00"
+  },
+  {
+    "id": "20261225-194720-1",
+    "key": "motivacija",
+    "slot": "08:00",
+    "title": "Previše razmišljanja ubija više snova nego neuspeh.",
+    "caption": "Dok ti čekaš savršen trenutak, neko manje spreman već uzima tvoj deo tržišta.\n\nPreduga analiza nije nikakva strategija, već samo kamuflirani strah od greške. Savršeni uslovi ne postoje i nikada se neće pojaviti. Jedina stvarna prednost u poslu jeste brzina realizacije. Svaki dan proveden u premišljanju o tome da li da pokreneš novu ideju jeste dan izgubljenih rezultata. Bolje je napraviti nesavršen korak napred i prilagođavati pravac u hodu, nego stajati u mestu sa savršenim planom na papiru.\n\nOdaberi danas jednu stvar koju odlažeš duže od sedam dana i napravi prvi konkretan potez u narednih 30 minuta. Sačuvaj ovu objavu za trenutke kada počneš da oklevaš.\n\n#mindset #fokus #produktivnost #akcija #disciplina #biznis #ciljevi #uspeh",
+    "topic": "Prevazilaženje paralize analizom i brzina realizacije",
+    "image_prompt": "A sharp entrepreneur in a dark tailored suit walking briskly through a sleek modern glass skyscraper corridor, dramatic morning shadows, cinematic lighting.",
+    "ai_bg": true,
+    "image": "posts/20261225-194720/1-motivacija.jpg",
+    "status": "pending",
+    "created": "2026-12-25T19:47:24.503381+01:00"
+  },
+  {
+    "id": "20261225-194720-2",
+    "key": "novac",
+    "slot": "13:00",
+    "title": "Pravilo 72 otkriva tačnu brzinu tvog novca.",
+    "caption": "Ako ne znaš koliko brzo tvoj kapital raste, novac ti se neprimetno topi.\n\nPravilo 72 je najjednostavniji finansijski kalkulator koji moraš znati napamet. Samo podeli broj 72 sa očekivanom stopom prinosa ili inflacije i dobićeš tačan broj godina potrebnih da se iznos udvostruči ili prepolovi.\n\nNa primer, ako uložiš 1.000 evra uz godišnji prinos od 8 procenata, tvoj novac će se udvostručiti na 2.000 evra za tačno devet godina (72 podeljeno sa 8). Sa druge strane, uz inflaciju od 6 procenata, realna kupovna moć tvojih 100.000 dinara na štednom računu prepoloviće se za svega 12 godina ako novac stoji pasivan.\n\nSačuvaj ovaj finansijski alat i primeni ga pre svake sledeće investicione odluke.\n\n#finansije #novac #investiranje #kapital #stednja #edukacija #bogatstvo #biznis",
+    "topic": "Finansijsko pravilo 72 za udvostručenje kapitala",
+    "image_prompt": "Stacks of Euro and Dinar currency neatly arranged next to a luxury dark metal mechanical watch on black slate, moody dramatic studio lighting.",
+    "ai_bg": false,
+    "image": "posts/20261225-194720/2-novac.jpg",
+    "status": "pending",
+    "created": "2026-12-25T19:48:25.138425+01:00"
+  },
+  {
+    "id": "20261225-194720-3",
+    "key": "prodaja",
+    "slot": "18:00",
+    "title": "Prestani da tražiš potvrdan odgovor u prodaji.",
+    "caption": "Ljudi se plaše reči „DA“ jer osećaju gubitak kontrole, ali obožavaju da kažu „NE“.\n\nReč „NE“ sagovorniku pruža trenutni osećaj sigurnosti. Iskoristi to i preokreni svoja prodajna pitanja ka negaciji kako bi smanjio otpor. Umesto: „Imate li pet minuta za razgovor?“, pitaj klijenta: „Da li je loš trenutak za dva minuta razgovora?“. Umesto pitanja: „Da li se slažete sa ponudom?“, postavi pitanje: „Da li bi bilo potpuno nerazumno da testiramo ovu saradnju na mesec dana?“. Kada pregovaraš sa šefom, pitaj: „Da li se protiviš tome da preuzmem ovaj projekat pod svojim uslovima?“.\n\nIsprobaj ovu tehniku danas na prvom sledećem pozivu i podeli objavu sa kolegom koji radi u prodaji.\n\n#prodaja #pregovaranje #komunikacija #uticaj #biznis #psihologija #karijera #uspeh",
+    "topic": "Tehnika pitanja orijentisanih na odgovor NE",
+    "image_prompt": "Two serious business executives negotiating across an expansive dark mahogany table in a high-floor corner boardroom, cinematic low-key lighting, shallow depth of field.",
+    "ai_bg": true,
+    "image": "posts/20261225-194720/3-prodaja.jpg",
+    "status": "pending",
+    "created": "2026-12-25T19:48:29.075189+01:00"
   }
 ]
