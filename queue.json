@@ -980,8 +980,11 @@
     "image_prompt": "Close-up of a sleek glass desk with financial contracts and a smartphone, moody dramatic lighting, dark corporate office background, photorealistic.",
     "ai_bg": true,
     "image": "posts/20261224-132944/2-novac-ai.jpg",
-    "status": "pending",
-    "created": "2026-12-24T13:30:49.733514+01:00"
+    "status": "published",
+    "created": "2026-12-24T13:30:49.733514+01:00",
+    "ig_media_id": "18117218498189917",
+    "published_slot": "2026-12-25 13:00",
+    "published_at": "2026-12-25T13:05:00.724313+01:00"
   },
   {
     "id": "20261224-132944-3",
