@@ -1028,8 +1028,11 @@
     "image_prompt": "Stacks of Euro and Dinar currency neatly arranged next to a luxury dark metal mechanical watch on black slate, moody dramatic studio lighting.",
     "ai_bg": true,
     "image": "posts/20261225-194720/2-novac-ai.jpg",
-    "status": "pending",
-    "created": "2026-12-25T19:48:25.138425+01:00"
+    "status": "published",
+    "created": "2026-12-25T19:48:25.138425+01:00",
+    "ig_media_id": "18656985529063493",
+    "published_slot": "2026-12-26 13:00",
+    "published_at": "2026-12-26T13:02:07.158391+01:00"
   },
   {
     "id": "20261225-194720-3",
