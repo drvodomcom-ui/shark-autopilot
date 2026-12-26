@@ -1044,7 +1044,10 @@
     "image_prompt": "Two serious business executives negotiating across an expansive dark mahogany table in a high-floor corner boardroom, cinematic low-key lighting, shallow depth of field.",
     "ai_bg": true,
     "image": "posts/20261225-194720/3-prodaja.jpg",
-    "status": "pending",
-    "created": "2026-12-25T19:48:29.075189+01:00"
+    "status": "published",
+    "created": "2026-12-25T19:48:29.075189+01:00",
+    "ig_media_id": "18340414891263700",
+    "published_slot": "2026-12-26 18:00",
+    "published_at": "2026-12-26T18:03:20.476587+01:00"
   }
 ]
