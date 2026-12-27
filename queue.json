@@ -1052,5 +1052,44 @@
     "ig_media_id": "18340414891263700",
     "published_slot": "2026-12-26 18:00",
     "published_at": "2026-12-26T18:03:20.476587+01:00"
+  },
+  {
+    "id": "20261227-131035-1",
+    "key": "motivacija",
+    "slot": "08:00",
+    "title": "Tvoj fokus određuje tvoju cenu na tržištu",
+    "caption": "Gde ti odlazi pažnja, tamo ti odlazi i novac.\n\nVećina ljudi troši energiju na stvari koje ne može da kontroliše: vesti, tuđa mišljenja i tuđe uspehe. Ajkula gleda samo svoj plen. Kada rasipaš fokus na deset strana, ne završavaš ništa vrhunski. Tržište ne plaća prosečnost, plaća vrhunsku egzekuciju.\n\nKako ovo primeniti danas:\nIzaberi samo jedan ključni zadatak koji ti donosi direktan napredak ili prihod. Isključi telefon, ugasi notifikacije i završi ga pre nego što pogledaš bilo šta drugo. Prvo tvoj cilj, pa onda ceo svet.\n\nSačuvaj ovu objavu kao podsetnik pre početka radnog dana.\n\n#mindset #fokus #uspeh #disciplina #produktivnost #biznis #ciljevi #motivacija #sharkmindset #napredak",
+    "topic": "Umeravanje nepodeljenog fokusa na jedan ključni zadatak",
+    "image_prompt": "A sharp-dressed professional sitting alone at an executive dark oak desk, intense cinematic side lighting, moody dark office, minimalist luxury atmosphere, photorealistic 8k.",
+    "ai_bg": true,
+    "image": "posts/20261227-131035/1-motivacija.jpg",
+    "status": "pending",
+    "created": "2026-12-27T13:10:40.843427+01:00"
+  },
+  {
+    "id": "20261227-131035-2",
+    "key": "novac",
+    "slot": "13:00",
+    "title": "Razlika između keša i stvarne neto vrednosti",
+    "caption": "Pun novčanik ne znači da si bogat ako su dugovi veći od imovine.\n\nMnogi mere finansijski uspeh samo po tome koliko novca legne svakog prvog u mesecu. Međutim, stvarna finansijska snaga je tvoja neto vrednost: ono što poseduješ minus ono što duguješ.\n\nPrimer u evrima:\nAko na računu imaš 3.000 evra, a istovremeno duguješ 2.500 evra na kreditnoj kartici i dozvoljenom minusu, tvoja realna rezerva je samo 500 evra. Lažna sigurnost trošenja tuđeg novca drži ljude u mestu.\n\nDanas sedi, saberi svu ušteđevinu i oduzmi sve tekuće dugove. Suoči se sa pravom cifrom i napravi plan da je podigneš.\n\nPodeli ovo sa nekim ko želi bolju kontrolu nad parama.\n\n#finansije #novac #budzet #stednja #netovrednost #finansijskapismenost #ulaganje #bogatstvo #dugovi #srpskibiznis",
+    "topic": "Obračun lične neto vrednosti i kontrola dugova",
+    "image_prompt": "Close-up of a sleek black fountain pen next to neat stacks of euro banknotes on a matte black stone surface, dramatic moody lighting, photorealistic.",
+    "ai_bg": false,
+    "image": "posts/20261227-131035/2-novac.jpg",
+    "status": "pending",
+    "created": "2026-12-27T13:11:41.444747+01:00"
+  },
+  {
+    "id": "20261227-131035-3",
+    "key": "prodaja",
+    "slot": "18:00",
+    "title": "Pretvori prigovor na cenu u pitanje prioriteta",
+    "caption": "Kada klijent kaže „Preskupo je“, retko misli na nedostatak novca.\n\nOn zapravo kaže: „Još mi nisi dokazao da ovo vredi mog novca.“ Umesto da se odmah povlačiš i nudiš popust, primeni preokret fokusiranjem na cenu nečinjenja.\n\nKako ovo primeniti danas u razgovoru:\nKada čuješ da je skupo, mirno pitaj: „Skupo u poređenju sa čim?“ ili „Koliko vas trenutno košta problem koji pokušavamo da rešimo ovim rešenjem?“ Na primer, ako klijentu softver košta 300 evra, a zbog starog načina rada gubi 1.000 evra mesečno na greške, tvoja ponuda je zapravo ušteda.\n\nPreusmeri razgovor sa cene na gubitak koji trpi bez tebe.\n\nKomentariši kako ti reaguješ na prigovor o ceni.\n\n#prodaja #pregovaranje #biznis #vestineprodaje #preduzetnistvo #kupci #ponuda #psihologijaprodaje #posao #zarada",
+    "topic": "Tehnika upoređivanja cene sa troškom problema",
+    "image_prompt": "Two professionals in dark tailored suits having a serious discussion across a glass table in a modern corporate boardroom, cinematic atmosphere, moody lighting, realistic.",
+    "ai_bg": true,
+    "image": "posts/20261227-131035/3-prodaja.jpg",
+    "status": "pending",
+    "created": "2026-12-27T13:11:45.159048+01:00"
   }
 ]
