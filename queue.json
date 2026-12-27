@@ -1089,7 +1089,10 @@
     "image_prompt": "Two professionals in dark tailored suits having a serious discussion across a glass table in a modern corporate boardroom, cinematic atmosphere, moody lighting, realistic.",
     "ai_bg": true,
     "image": "posts/20261227-131035/3-prodaja.jpg",
-    "status": "pending",
-    "created": "2026-12-27T13:11:45.159048+01:00"
+    "status": "published",
+    "created": "2026-12-27T13:11:45.159048+01:00",
+    "ig_media_id": "18122647793468708",
+    "published_slot": "2026-12-27 18:00",
+    "published_at": "2026-12-27T18:31:57.638336+01:00"
   }
 ]
