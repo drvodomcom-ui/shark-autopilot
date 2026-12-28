@@ -1076,8 +1076,11 @@
     "image_prompt": "Close-up of a sleek black fountain pen next to neat stacks of euro banknotes on a matte black stone surface, dramatic moody lighting, photorealistic.",
     "ai_bg": true,
     "image": "posts/20261227-131035/2-novac-ai.jpg",
-    "status": "pending",
-    "created": "2026-12-27T13:11:41.444747+01:00"
+    "status": "published",
+    "created": "2026-12-27T13:11:41.444747+01:00",
+    "ig_media_id": "18410607910201670",
+    "published_slot": "2026-12-28 13:00",
+    "published_at": "2026-12-28T15:05:55.140745+01:00"
   },
   {
     "id": "20261227-131035-3",
