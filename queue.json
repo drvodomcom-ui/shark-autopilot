@@ -1100,5 +1100,44 @@
     "ig_media_id": "18122647793468708",
     "published_slot": "2026-12-27 18:00",
     "published_at": "2026-12-27T18:31:57.638336+01:00"
+  },
+  {
+    "id": "20261229-143328-1",
+    "key": "motivacija",
+    "slot": "08:00",
+    "title": "Cena bežanja od neprijatnih zadataka uvek se plaća stagnacijom.",
+    "caption": "Ako stalno odlažeš ono što ti stvara nelagodu, sam biraš prosek.\n\nUspeh nije u tome koliko stvari radiš sa lakoćom, već koliko neprijatnih, a presudnih odluka možeš da doneseš pre podneva. Većina ljudi bira trenutni komfor i time plaća dugoročnu cenu stagnacije.\n\nKako ovo primeniti danas: Identifikuj jedan razgovor, poziv ili zadatak koji odlažeš već danima zato što ti je naporan. Uradi ga u prvih sat vremena radnog vremena, pre proveravanja poruka i mejlova. Kada pobediš taj otpor odmah ujutru, ostatak dana igraš pod tvojim uslovima.\n\nSačuvaj ovu objavu kao podsetnik i prelomi danas.\n\n#mindset #motivacija #disciplina #fokus #uspeh #posao #produktivnost #sharkmindset #napredak #ciljevi",
+    "topic": "Suočavanje sa neprijatnim zadatkom odmah ujutru",
+    "image_prompt": "Dramatic dark cinematic shot of a determined professional in an upscale office overlooking a foggy city skyline at sunrise, moody tones, hyperrealistic.",
+    "ai_bg": false,
+    "image": "posts/20261229-143328/1-motivacija.jpg",
+    "status": "pending",
+    "created": "2026-12-29T14:34:29.494466+01:00"
+  },
+  {
+    "id": "20261229-143328-2",
+    "key": "novac",
+    "slot": "13:00",
+    "title": "Prava cena stvari meri se po svakoj upotrebi.",
+    "caption": "Nije svaka skupa stvar bacanje para, niti je jeftina kupovina uvek ušteda.\n\nKljuč pametnog trošenja je računica troška po upotrebi. Kada kupuješ predmet koji koristiš svakodnevno — poput kvalitetnog radnog stola, laptopa ili obuće — podeli ukupnu cenu sa brojem dana korišćenja.\n\nPrimer: Cipele od 15.000 dinara koje nosiš tri sezone (oko 300 dana) koštaju te samo 50 dinara po nošenju. S druge strane, jeftina jakna kupljena na rasprodaji za 4.000 dinara koju obučeš dva puta košta te 2.000 dinara po nošenju.\n\nPre nego što kupiš bilo šta danas, izračunaj realnu cenu po upotrebi, a ne samo cifru sa etikete.\n\nPodeli ovo sa prijateljem koji stalno troši na jeftine sitnice.\n\n#novac #finansije #investiranje #pametnatrgovina #licnefinansije #budzet #stednja #biznis #sharkmindset #bogatstvo",
+    "topic": "Trošak po upotrebi pri kupovini stvari",
+    "image_prompt": "High quality leather shoes and a sleek minimalist watch placed on a dark polished wooden table, dramatic cinematic lighting, deep shadows, ultra realistic.",
+    "ai_bg": true,
+    "image": "posts/20261229-143328/2-novac.jpg",
+    "status": "pending",
+    "created": "2026-12-29T14:34:34.317580+01:00"
+  },
+  {
+    "id": "20261229-143328-3",
+    "key": "prodaja",
+    "slot": "18:00",
+    "title": "Nikada ne spuštaj cenu bez smanjenja obima posla.",
+    "caption": "Čim spustiš cenu bez ikakvog uslova, klijent zna da si ga na početku precenio.\n\nKada kupac ili klijent kaže da je preskupo i zatraži popust, većina prodavaca se uplaši i odmah popusti. Prava pregovaračka tehnika je odbrana vrednosti kroz prilagođavanje obima posla.\n\nKako ovo primeniti danas: Umesto da spustiš ponudu sa 1.000 evra na 800 evra za isti rad, reci: „Razumem vaš budžet. Možemo da se uklopimo u 800 evra, ali u tom paketu izbacujemo izveštaje na nedeljnom nivou i rok isporuke produžavamo na 15 dana umesto 7.“\n\nTako čuvaš svoj autoritet, braniš marginu i učiš klijenta da svaki ustupak ima cenu.\n\nSačuvaj ovaj šablon za sledeće pregovore sa klijentom ili poslodavcem.\n\n#prodaja #pregovaranje #biznis #posao #finansije #strategija #komunikacija #sharkmindset #klijenti #zarada",
+    "topic": "Prilagođavanje obima posla umesto popusta na cenu",
+    "image_prompt": "Two confident business professionals negotiating across a dark modern boardroom table with documents, dramatic side lighting, high contrast, cinematic atmosphere, 8k.",
+    "ai_bg": false,
+    "image": "posts/20261229-143328/3-prodaja.jpg",
+    "status": "pending",
+    "created": "2026-12-29T14:35:35.101329+01:00"
   }
 ]
