@@ -1140,7 +1140,10 @@
     "image_prompt": "Two confident business professionals negotiating across a dark modern boardroom table with documents, dramatic side lighting, high contrast, cinematic atmosphere, 8k.",
     "ai_bg": true,
     "image": "posts/20261229-143328/3-prodaja-ai.jpg",
-    "status": "pending",
-    "created": "2026-12-29T14:35:35.101329+01:00"
+    "status": "published",
+    "created": "2026-12-29T14:35:35.101329+01:00",
+    "ig_media_id": "18108068834433483",
+    "published_slot": "2026-12-30 18:00",
+    "published_at": "2026-12-30T20:56:22.198783+01:00"
   }
 ]
