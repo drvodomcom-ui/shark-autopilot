@@ -1124,8 +1124,11 @@
     "image_prompt": "High quality leather shoes and a sleek minimalist watch placed on a dark polished wooden table, dramatic cinematic lighting, deep shadows, ultra realistic.",
     "ai_bg": true,
     "image": "posts/20261229-143328/2-novac.jpg",
-    "status": "pending",
-    "created": "2026-12-29T14:34:34.317580+01:00"
+    "status": "published",
+    "created": "2026-12-29T14:34:34.317580+01:00",
+    "ig_media_id": "17882757540573991",
+    "published_slot": "2026-12-30 13:00",
+    "published_at": "2026-12-30T13:44:46.000608+01:00"
   },
   {
     "id": "20261229-143328-3",
