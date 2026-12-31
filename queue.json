@@ -1148,5 +1148,44 @@
     "ig_media_id": "18108068834433483",
     "published_slot": "2026-12-30 18:00",
     "published_at": "2026-12-30T20:56:22.198783+01:00"
+  },
+  {
+    "id": "20261231-140524-1",
+    "key": "motivacija",
+    "slot": "08:00",
+    "title": "Ne juri ciljeve nego izgradi identitet pobednika",
+    "caption": "Ciljevi te ne čine uspešnim, tvoje navike te čine.\n\nUmesto da kažeš „želim da zaradim više novca“, reci sebi „ja sam osoba koja svakog dana radi na povećanju svoje vrednosti“. Cilj je privremen, ali identitet diktira svaki tvoj sledeći potez. Kada promeniš način na koji vidiš sebe, tvoji postupci se prirodno menjaju. Ne čekaš priliku, ti je stvaraš jer je to deo onoga ko si.\n\nDanas donesi jednu odluku ne na osnovu toga kako se osećaš, već na osnovu toga ko želiš da postaneš. Ako želiš uspeh, postupi kao profesionalac već u sledećem satu.\n\nSačuvaj ovaj post i podeli ga sa nekim kome je potreban podsetnik.\n\n#mindset #uspeh #motivacija #disciplina #biznis #zivot #fokus #srpskicitati #ajkula",
+    "topic": "Izgradnja identiteta kroz svakodnevne postupke",
+    "image_prompt": "A sharp businessman in a dark tailored suit walking purposefully through a moody glass skyscraper hallway, cinematic lighting, dramatic shadows, realistic photo.",
+    "ai_bg": true,
+    "image": "posts/20261231-140524/1-motivacija.jpg",
+    "status": "pending",
+    "created": "2026-12-31T14:05:28.857715+01:00"
+  },
+  {
+    "id": "20261231-140524-2",
+    "key": "novac",
+    "slot": "13:00",
+    "title": "Pravilo kupovine: Da li kupuješ imovinu ili status?",
+    "caption": "Loš dug te osiromašuje, dobar dug ti kupuje slobodu.\n\nKupovina novog automobila od 15.000 evra na potrošački kredit gde ti rata nosi 300 evra mesečno jeste loš dug. Taj auto gubi vrednost čim izđe iz salona. Sa druge strane, ako uzmeš 15.000 evra kredita za kupovinu mašine ili opreme koja ti mesečno donosi 600 evra čistog prihoda, to je dobar dug. Dobar dug otplaćuje sam sebe i pravi ti profit.\n\nPre nego što sledeći put uzmeš kredit ili obavezu, zapitaj se: da li ovaj novac ide u nešto što gubi vrednost ili u nešto što donosi novac?\n\nSačuvaj ovaj finansijski savet i primeni ga već danas.\n\n#novac #finansije #investiranje #budzet #kredit #biznis #uspeh #zarada #srpski",
+    "topic": "Razlika između dobrog i lošeg duga",
+    "image_prompt": "A sleek dark office with stack of euro banknotes beside a high-end luxury watch on a polished mahogany desk, dramatic dim lighting, cinematic realistic photo.",
+    "ai_bg": false,
+    "image": "posts/20261231-140524/2-novac.jpg",
+    "status": "pending",
+    "created": "2026-12-31T14:06:29.587785+01:00"
+  },
+  {
+    "id": "20261231-140524-3",
+    "key": "prodaja",
+    "slot": "18:00",
+    "title": "Tehnika diskvalifikacije: Nemoj prodavati svakome",
+    "caption": "Najbrži način da povećaš prodaju jeste da prestaneš da gubiš vreme na pogrešne ljude.\n\nTehnika diskvalifikacije podrazumeva da na samom početku razgovora postaviš pitanje koje filtrira nerealne kupce. Zvuči ovako: „Naša usluga zahteva potpunu posvećenost i određeni budžet. Da li ste zaista spremni da uložite u ovaj rezultat danas ili samo istražujete opcije?“\n\nKada kupac deluje neodlučno, nemoj ga moliti. Postavi mu direktno pitanje i postavi granicu. Ljudi više cene tvoje vreme i ponudu kada vide da nisi očajan za prodajom.\n\nPodeli ovaj savet sa kolegom koji se muči u pregovorima.\n\n#prodaja #pregovori #biznis #komunikacija #uspeh #preduzetnistvo #klijenti #zarada",
+    "topic": "Tehnika diskvalifikacije nespremnih kupaca u pregovorima",
+    "image_prompt": "Two confident professionals sitting across each other in a modern dimly lit executive boardroom, intense focused atmosphere, photorealistic cinematic lighting.",
+    "ai_bg": true,
+    "image": "posts/20261231-140524/3-prodaja.jpg",
+    "status": "pending",
+    "created": "2026-12-31T14:06:33.768461+01:00"
   }
 ]
