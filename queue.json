@@ -1172,8 +1172,11 @@
     "image_prompt": "A sleek dark office with stack of euro banknotes beside a high-end luxury watch on a polished mahogany desk, dramatic dim lighting, cinematic realistic photo.",
     "ai_bg": true,
     "image": "posts/20261231-140524/2-novac-ai.jpg",
-    "status": "pending",
-    "created": "2026-12-31T14:06:29.587785+01:00"
+    "status": "published",
+    "created": "2026-12-31T14:06:29.587785+01:00",
+    "ig_media_id": "18162378931518440",
+    "published_slot": "2027-01-01 13:00",
+    "published_at": "2027-01-01T14:33:08.321360+01:00"
   },
   {
     "id": "20261231-140524-3",
