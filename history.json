@@ -403,5 +403,20 @@
     "date": "2026-12-31",
     "topic": "Tehnika diskvalifikacije nespremnih kupaca u pregovorima",
     "key": "prodaja"
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "Prevazilaženje otpora početka rada pravilom pet minuta",
+    "key": "motivacija"
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "Pravilo trostruke rezerve pre kupovine luksuznih stvari",
+    "key": "novac"
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "Tehnika pitanja uslova za postizanje pregovaračkog dogovora",
+    "key": "prodaja"
   }
 ]
