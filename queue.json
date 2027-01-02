@@ -1218,8 +1218,8 @@
     "caption": "Kupovina na gornjoj granici mogućnosti nije standard, već finansijska zamka. Pravilo trostruke rezerve je surovo i efikasno: ako želiš telefon ili odelo od 60.000 dinara, moraš na računu imati slobodnih 180.000 dinara nakon te uplate. Kada kupovina jednog predmeta isprazni tvoj tekući račun, taj predmet suštinski ne poseduješ ti – on poseduje tebe. Pravi finansijski mir postoji onda kada transakcija ne menja tvoju sigurnost ni za milimetar. Troši samo slobodan višak.\n\nPodeli ovo sa nekim ko troši novac do nule.\n\n#finansije #novac #pametantrosak #budzet #kapital #sigurnost #stabilnost #bogatstvo",
     "topic": "Pravilo trostruke rezerve pre kupovine luksuznih stvari",
     "image_prompt": "A sleek black leather wallet on a dark marble table next to crisp banknotes, subtle rim light, moody cinematic interior, photorealistic depth",
-    "ai_bg": false,
-    "image": "posts/20270102-192838/2-novac.jpg",
+    "ai_bg": true,
+    "image": "posts/20270102-192838/2-novac-ai.jpg",
     "status": "pending",
     "created": "2027-01-02T19:29:43.614359+01:00"
   },
